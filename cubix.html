@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CubiX - Little Explorer</title>
+<meta name="description" content="CubiX - Little Explorer is a one-handed climbing game for iPhone and Android by Pickline Studio. Choose a small or a big jump and climb from a green valley to deep space. The page shows the four worlds, the eight characters, the daily climb and a small playable taste.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="preload" href="assets/Figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="play.js" defer></script>
+</head>
+<body class="cubix">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap">
+<a href="index.html" aria-label="Pickline Studio, home"><img src="assets/logo.svg" alt="Pickline Studio" width="208" height="55"></a>
+<nav aria-label="Main"><a href="index.html#games">Games</a><a href="index.html#about">About</a><a href="index.html#technology">Technology</a><a href="index.html#careers" class="opt">Careers</a><a class="btn" href="index.html#contact">Contact us</a></nav>
+</header>
+<main id="main">
+<section class="scene universe top" data-scene="universe" data-crew="cosmic"><canvas aria-hidden="true"></canvas><div class="wrap"><h1><img src="assets/cubix-logo.webp" alt="CubiX" width="720" height="257"><span>Little Explorer</span></h1><p>Two buttons. One little cube. A very long way up.</p><span class="soon">Coming to iPhone and Android</span></div><button type="button" class="motion">Pause motion</button></section>
+
+<section class="how"><div class="wrap"><h2>Pick a jump. Fast.</h2>
+<div class="pair"><div><img src="assets/hero-classic.webp" alt="" width="120" height="120"><span class="pillar"></span><strong class="key small"><svg viewBox="0 0 24 16" aria-hidden="true"><path d="m5 12 7-7 7 7"/></svg>SMALL</strong><p>for normal pillars</p></div>
+<div><img src="assets/hero-classic.webp" alt="" width="120" height="120"><span class="pillar tall"></span><strong class="key big"><svg viewBox="0 0 24 22" aria-hidden="true"><path d="m5 11 7-7 7 7M5 19l7-7 7 7"/></svg>BIG</strong><p>for tall pillars</p></div></div></div></section>
+
+<section class="scene edge " data-scene="edge" data-crew="gold"><canvas aria-hidden="true"></canvas><div class="wrap"><h2>Edge of Space</h2><p>Climb to height 151 and look down.</p></div></section>
+
+<section class="cast"><div class="wrap"><h2>Eight little explorers</h2><p>Climb, earn stars, bring them all.</p><div class="lineup"><button type="button" class="hop" style="--h:60px"><img src="assets/hero-classic.webp" alt="" width="120" height="120" loading="lazy"><span class="pillar"><b>Classic</b><i>Yours from the start</i></span></button><button type="button" class="hop" style="--h:90px"><img src="assets/hero-red.webp" alt="" width="120" height="120" loading="lazy"><span class="pillar"><b>Red</b><i>10 stars</i></span></button><button type="button" class="hop" style="--h:120px"><img src="assets/hero-blue.webp" alt="" width="120" height="120" loading="lazy"><span class="pillar"><b>Blue</b><i>25 stars</i></span></button><button type="button" class="hop" style="--h:150px"><img src="assets/hero-green.webp" alt="" width="120" height="120" loading="lazy"><span class="pillar"><b>Green</b><i>40 stars</i></span></button><button type="button" class="hop" style="--h:180px"><img src="assets/hero-gold.webp" alt="" width="120" height="120" loading="lazy"><span class="pillar"><b>Gold</b><i>60 stars</i></span></button><button type="button" class="hop" style="--h:210px"><img src="assets/hero-purple.webp" alt="" width="120" height="120" loading="lazy"><span class="pillar"><b>Purple</b><i>90 stars</i></span></button><button type="button" class="hop" style="--h:240px"><img src="assets/hero-obsidian.webp" alt="" width="120" height="120" loading="lazy"><span class="pillar"><b>Obsidian</b><i>125 stars</i></span></button><button type="button" class="hop" style="--h:270px"><img src="assets/hero-cosmic.webp" alt="" width="120" height="120" loading="lazy"><span class="pillar"><b>Cosmic</b><i>250 stars</i></span></button></div></div></section>
+
+<section class="scene clouds " data-scene="clouds" data-crew="red"><canvas aria-hidden="true"></canvas><div class="wrap"><h2>Above the Clouds</h2><p>From height 51, the ground is gone.</p></div></section>
+
+<section class="daily"><div class="wrap"><div><h2>One climb a day. Same for everyone.</h2><p>Try it as often as you like. Miss a day and you lose nothing.</p></div><div class="phone"><img src="assets/cubix-daily.webp" alt="A new daily best of 21" width="540" height="1170" loading="lazy"></div></div></section>
+
+<section class="scene valley try" data-scene="valley" data-crew="classic" data-ay-s=".6"><canvas aria-hidden="true"></canvas><div class="wrap"><div class="copy"><h2>Your turn</h2><p>Every climb starts in the valley. Look at the next pillar and jump.</p></div>
+<div class="score"><span class="count">0</span><p class="say" role="status"></p></div></div><div class="wrap play"><span></span><div><div class="pad"><button type="button" class="key small" data-jump="small"><svg viewBox="0 0 24 16" aria-hidden="true"><path d="m5 12 7-7 7 7"/></svg>SMALL</button><button type="button" class="key big" data-jump="big"><svg viewBox="0 0 24 22" aria-hidden="true"><path d="m5 11 7-7 7 7M5 19l7-7 7 7"/></svg>BIG</button></div></div></div></section>
+</main>
+<footer><div class="wrap crew" aria-hidden="true"><img class="hop" src="assets/hero-classic.webp" alt="" width="64" height="64" loading="lazy"><img class="hop" src="assets/hero-red.webp" alt="" width="64" height="64" loading="lazy"><img class="hop" src="assets/hero-blue.webp" alt="" width="64" height="64" loading="lazy"><img class="hop" src="assets/hero-green.webp" alt="" width="64" height="64" loading="lazy"><img class="hop" src="assets/hero-gold.webp" alt="" width="64" height="64" loading="lazy"><img class="hop" src="assets/hero-purple.webp" alt="" width="64" height="64" loading="lazy"><img class="hop" src="assets/hero-obsidian.webp" alt="" width="64" height="64" loading="lazy"><img class="hop" src="assets/hero-cosmic.webp" alt="" width="64" height="64" loading="lazy"></div><div class="wrap bar"><img src="assets/mark-soft.svg" alt="" width="40" height="41"><span>© 2026 Pickline Studio</span><a href="cubix.html">CubiX</a><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a></div></footer>
+</body>
+</html>
